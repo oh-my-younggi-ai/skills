@@ -2,22 +2,28 @@
 
 내가 만든 Claude Code 스킬 모음. **eval 정의 → 측정 → 실패모드 분석 → 개선 → 재측정** 루프를
 지향한다. 개선 이력은 각 스킬의 `CHANGELOG.md`에 남기고, 측정까지 이뤄진 스킬(product-planning,
-scenario-dev, cs-interview 의 cs-wiki)은 `evals/`·`benchmarks/`를 함께 보관한다. 나머지는 순차 도입 중.
+scenario-dev, cs-interview 의 cs-wiki)은 `evals/`, `benchmarks/`를 함께 보관한다. 나머지는 순차 도입 중.
 
 ## 스킬 목록
 
 | 스킬 | 설명 |
 |---|---|
-| [product-planning](./product-planning/) | 흐릿한 아이디어 → 기획 문서 3종 (intake → discovery 4스테이지 → 화면·플로우 → 도메인 역학 기반 로드맵) · 📊 [벤치](./product-planning/benchmarks/) |
-| [scenario-dev](./scenario-dev/) | BDD 시나리오 주도 개발 (capture → confirm → cover → verify → present) · 📊 [벤치](./scenario-dev/benchmarks/) |
+| [product-planning](./product-planning/) | 흐릿한 아이디어 → 기획 문서 3종 (intake → discovery 4스테이지 → 화면, 플로우 → 도메인 역학 기반 로드맵) ,  📊 [벤치](./product-planning/benchmarks/) |
+| [scenario-dev](./scenario-dev/) | BDD 시나리오 주도 개발 (capture → confirm → cover → verify → present) ,  📊 [벤치](./scenario-dev/benchmarks/) |
 | [iterative-refactor](./iterative-refactor/) | 배치 → 테스트 게이트 → 커밋 리팩터링 |
 | [design-doc](./design-doc/) | 설계 문서 작성 (topic → clarify → draft & review) |
 | [bmad-quick-dev](./bmad-quick-dev/) | 빠른 개발 워크플로우 (clarify → plan → implement → review) |
-| [blog-voice](./blog-voice/) | 블로그 문체 가이드 — 회고·기술 에세이 작성/퇴고 시 내 말투를 유지 |
+| [blog-voice](./blog-voice/) | 블로그 문체 가이드 - 회고, 기술 에세이 작성/퇴고 시 내 말투를 유지 |
+| [test-driven-development](./test-driven-development/) | 실패하는 테스트부터 작성하는 TDD 개발 |
+| [deep-interview](./deep-interview/) | 모호한 요청을 질문으로 구체화하는 요구사항 인터뷰 |
+| [grill-me](./grill-me/) | grilling을 호출해 계획이나 설계를 검토하는 인터뷰 |
+| [grilling](./grilling/) | 결정의 의존 관계를 따라 질문하는 인터뷰, grill-me 실행에 필요 |
+| [branch-review](./branch-review/) | 기준 커밋부터의 변경을 코딩 표준과 요구사항 기준으로 각각 리뷰 |
+| [techwriting](./techwriting/) | 기술 문서 초안의 최소 품질을 18개 항목으로 자가 점검 |
 
 ## 별도 프로젝트
 
-- **cs-interview** — CS 지식 위키 구축(cs-wiki) + 그 위키 기준 모의면접(cs-interviewer).
+- **cs-interview** - CS 지식 위키 구축(cs-wiki) + 그 위키 기준 모의면접(cs-interviewer).
   한 쌍이라 독립 repo 로 분리: https://github.com/oh-my-younggi-ai/cs-interview
 
 ## 설치
@@ -44,7 +50,7 @@ ln -sfn "$PWD/scenario-dev" ~/.agents/skills/scenario-dev   # 공용 홈
 ln -sfn "$PWD/scenario-dev" ~/.claude/skills/scenario-dev
 ```
 
-> **주의 — 중복 노출**
+> **주의 - 중복 노출**
 > 같은 스킬을 여러 탐색 경로에 두면 목록에 그 수만큼 중복해서 뜬다.
 > Codex 는 `~/.codex/skills` 와 `~/.agents/skills` 를 모두 읽으므로, 둘 중 **한 곳에만** 둔다.
 
@@ -53,11 +59,11 @@ ln -sfn "$PWD/scenario-dev" ~/.claude/skills/scenario-dev
 
 ## 벤치마킹
 
-각 스킬의 변경은 **수치로 개선을 입증**한 뒤에만 받아들인다 — 방법론은
+각 스킬의 변경은 **수치로 개선을 입증**한 뒤에만 받아들인다 - 방법론은
 [BENCHMARKING.md](./BENCHMARKING.md), 실측 기록은 각 스킬의 `benchmarks/` 참고.
 (예: scenario-dev, 그리고 cs-interview repo 의 cs-wiki 기록)
 
 ## 컨벤션
 
 - 스킬은 `<name>/SKILL.md` + step-file 아키텍처로 설치 가능한 단위를 유지한다.
-- 개선 이력은 각 스킬의 `CHANGELOG.md`, 측정 수치는 `evals/`·`benchmarks/` 에 둔다.
+- 개선 이력은 각 스킬의 `CHANGELOG.md`, 측정 수치는 `evals/`, `benchmarks/` 에 둔다.
