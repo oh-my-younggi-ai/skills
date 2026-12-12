@@ -21,6 +21,33 @@ scenario-dev, cs-interview 의 cs-wiki)은 `evals/`, `benchmarks/`를 함께 보
 | [branch-review](./branch-review/) | 기준 커밋부터의 변경을 코딩 표준과 요구사항 기준으로 각각 리뷰 |
 | [techwriting](./techwriting/) | 기술 문서 초안의 최소 품질을 18개 항목으로 자가 점검 |
 
+### yg 워크플로
+
+기획부터 Draft PR, 결과 확인, 지식 반영까지 잇는 개발 워크플로. 하네스 스크립트 없이 어느 프로젝트에서나
+동작하고, 프로젝트에 검증 명령, 컨벤션 문서, LLM Wiki가 없으면 만들지 건너뛸지를 묻는다. 작업마다
+전체 모드(설계 단계와 검토 포함)와 가벼운 모드(계획, 테스트, 검증, 자기 점검)를 고른다.
+스킬끼리 서로 부르므로 `yg-*`를 함께 설치한다.
+
+| 스킬 | 설명 |
+|---|---|
+| [yg-workflow](./yg-workflow/) | 확정된 작업 계약을 TDD 구현, 검증, 리뷰, Draft PR, 결과 확인, 지식 반영까지 연결 |
+| [yg-planning](./yg-planning/) | 요청이나 Issue 초안을 작업 계약으로 구체화 (작업 유형 → 설계 단계 → 사람 확정) |
+| [yg-project-setup](./yg-project-setup/) | 프로젝트 설정을 찾아 기록하고 작업 모드를 정함 |
+| [yg-design-stages](./yg-design-stages/) | 요구사항, Core Entities, API, HLD, Deep Dive, 설계 평가, 배포 전 정할 것 작성 |
+| [yg-design-stage-review](./yg-design-stage-review/) | 설계 단계 섹션을 검토 질문으로 판정 |
+| [yg-writing-plans](./yg-writing-plans/) | 커밋 단위 구현 계획 작성 |
+| [yg-executing-plans](./yg-executing-plans/) | 작성된 계획 실행 |
+| [yg-test-driven-development](./yg-test-driven-development/) | 실패하는 테스트부터 작성하는 TDD |
+| [yg-verification-before-completion](./yg-verification-before-completion/) | 완료를 말하기 전 검증 근거 확인 |
+| [yg-code-review](./yg-code-review/) | 기준점부터의 변경을 표준과 요구사항 두 축으로 리뷰 |
+| [yg-backend-convention-review](./yg-backend-convention-review/) | Java 백엔드 변경의 컨벤션 리뷰 |
+| [yg-code-understanding](./yg-code-understanding/) | 최종 변경을 설명하고 가벼운 질문으로 이해 확인 |
+| [yg-llm-wiki](./yg-llm-wiki/) | 프로젝트 LLM Wiki 생성, 수집, 조회, 점검 |
+| [yg-deep-interview](./yg-deep-interview/) | 모호한 요청을 질문으로 구체화 |
+| [yg-grill-me](./yg-grill-me/), [yg-grilling](./yg-grilling/) | 계획이나 설계를 압박 검토하는 인터뷰 |
+| [yg-using-git-worktrees](./yg-using-git-worktrees/) | 격리된 worktree 준비 |
+| [yg-finishing-a-development-branch](./yg-finishing-a-development-branch/) | 구현이 끝난 브랜치의 통합 방법 결정 |
+
 ## 별도 프로젝트
 
 - **cs-interview** - CS 지식 위키 구축(cs-wiki) + 그 위키 기준 모의면접(cs-interviewer).
